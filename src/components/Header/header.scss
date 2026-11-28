@@ -1,0 +1,53 @@
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	max-width: 1240px;
+	margin: 45px auto 0;
+	padding: 0 20px;
+
+	&__logo {
+		display: flex;
+		align-items: center;
+
+		img {
+			height: 68px;
+			width: auto;
+		}
+	}
+
+	&__nav {
+		display: flex;
+		align-items: center;
+		gap: 57px;
+	}
+
+	&__link {
+		color: #000000;
+		font-size: 24px;
+		font-weight: 500;
+		text-decoration: none;
+
+		&.active {
+			text-decoration: underline;
+		}
+	}
+
+	@media (max-width: 768px) {
+		margin-top: 20px; 
+
+		&__logo img {
+			height: auto;
+			width: 145px;
+		}
+
+		&__nav {
+			gap: 26px;
+		}
+
+		&__link {
+			font-size: 12px;
+			text-transform: uppercase;
+		}
+	}
+}
