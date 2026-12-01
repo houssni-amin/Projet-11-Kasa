@@ -1,12 +1,12 @@
 import { Link, NavLink } from "react-router-dom"
-import logo from "../../assets/HeaderLogo.svg"
+import Headerlogo from "../../assets/header-logo.svg"
 import "./header.scss"
 
 function Header() {
 	return (
 		<header className="header">
 			<Link to="/" className="header__logo">
-				<img src={logo} alt="Logo Kasa" />
+				<img src={Headerlogo} alt="Logo Kasa" />
 			</Link>
 
 			<nav className="header__nav">
