@@ -1,0 +1,52 @@
+.banner {
+	position: relative;
+	width: 100%;
+	height: 223px;
+	border-radius: 25px;
+	overflow: hidden;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-top: 50px;
+	box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+
+	&::after {
+		content: "";
+		position: absolute;
+		inset: 0;
+		background-color: rgba(0, 0, 0, 0.6);
+	}
+
+	&__image {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+
+	&__title {
+		position: absolute;
+		z-index: 1;
+		margin: 0;
+		padding: 0 20px;
+		color: #ffffff;
+		font-size: 48px;
+		font-weight: 700;
+		text-align: center;
+		text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+	}
+
+	@media (max-width: 768px) {
+		height: 111px;
+		border-radius: 10px;
+		margin-top: 27px;
+		justify-content: flex-start;
+		box-shadow: none;
+
+		&__title {
+			font-size: 24px;
+			text-align: left;
+			padding: 0 16px;
+		}
+	}
+}
