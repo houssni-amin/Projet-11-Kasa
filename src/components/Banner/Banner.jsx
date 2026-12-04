@@ -1,6 +1,6 @@
 import "./banner.scss"
 
-function Banner({ image, title, alt = "Banner image" }) {
+function Banner({ image, title = "", alt = "Banner image" }) {
 	return (
 		<div className="banner">
 			<img src={image} alt={alt} className="banner__image" />

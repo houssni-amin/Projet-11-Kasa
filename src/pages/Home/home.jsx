@@ -2,7 +2,7 @@ import Banner from "../../components/Banner/Banner"
 import Card from "../../components/Card/Card"
 import logements from "../../data/logements.json"
 import "./home.scss"
-import bannerImage from "../../assets/banner-image.jpeg"
+import bannerImage from "../../assets/banner-home.jpeg"
 
 function Home() {
 	return (
