@@ -1,1 +1,156 @@
+.logement {
+	max-width: 1240px;
+	margin: 0 auto;
+  margin-top: 50px;
+	padding: 0 20px 0;
+  min-height: calc(100vh - 400px);
 
+
+	&__header {
+		display: flex;
+		justify-content: space-between;
+		gap: 20px;
+		margin-top: 30px;
+		margin-bottom: 24px;
+	}
+
+	&__title {
+		color: #ff6060;
+		font-size: 36px;
+		font-weight: 500;
+		margin: 0;
+	}
+
+	&__location {
+		color: #000000;
+		font-size: 18px;
+		font-weight: 500;
+		margin: 4px 0 20px;
+	}
+
+	&__tags {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+
+	&__tag {
+		min-width: 115px;
+		padding: 6px 20px;
+		border-radius: 15px;
+		background-color: #ff6060;
+		color: #ffffff;
+		font-size: 14px;
+		font-weight: 700;
+		text-align: center;
+	}
+
+	&__host-rating {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		align-items: flex-end;
+		gap: 20px;
+	}
+
+	&__host {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+	}
+
+	&__host-name {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-end;
+		color: #ff6060;
+		font-size: 18px;
+		font-weight: 500;
+		line-height: 1.4;
+	}
+
+	&__host-picture {
+		width: 64px;
+		height: 64px;
+		border-radius: 50%;
+		object-fit: cover;
+	}
+
+	&__rating {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+	}
+
+	&__star {
+		width: 24px;
+		height: 24px;
+	}
+
+	&__collapses {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 76px;
+		align-items: start;
+	}
+
+	@media (max-width: 768px) {
+		padding-bottom: 27px;
+
+
+		&__header {
+			flex-direction: column;
+			gap: 16px;
+			margin-top: 15px;
+			margin-bottom: 13px;
+		}
+
+		&__title {
+			font-size: 18px;
+		}
+
+		&__location {
+			font-size: 14px;
+			margin: 5px 0 10px;
+		}
+
+		&__tag {
+			min-width: 84px;
+			padding: 3px 14px;
+			border-radius: 5px;
+			font-size: 10px;
+		}
+
+		&__host-rating {
+			flex-direction: row-reverse;
+			justify-content: space-between;
+			align-items: center;
+		}
+
+		&__host-name {
+			font-size: 12px;
+		}
+
+		&__host-picture {
+			width: 32px;
+			height: 32px;
+		}
+
+		&__rating {
+			gap: 5px;
+		}
+
+		&__star {
+			width: 15px;
+			height: 15px;
+		}
+
+		&__collapses {
+			grid-template-columns: 1fr;
+			gap: 20px;
+		}
+	}
+}
